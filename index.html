@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curved Blade Fan Without Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fan-container">
+    <div class="fan">
+      <div class="blade blade1"></div>
+      <div class="blade blade2"></div>
+      <div class="blade blade3"></div>
+    </div>
+    <div class="controls">
+      <button id="toggleBtn">Start / Stop</button>
+      <label>Speed:
+        <input type="range" id="speedControl" min="0" max="1" step="0.01" value="0.5">
+      </label>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
